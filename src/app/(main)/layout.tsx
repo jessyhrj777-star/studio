@@ -23,6 +23,7 @@ import {
   LayoutDashboard,
   Sparkles,
   Users,
+  HeartPulse,
 } from 'lucide-react';
 import { Logo } from '@/components/logo';
 import { Button } from '@/components/ui/button';
@@ -54,6 +55,12 @@ const navItems = [
     icon: Sparkles,
     label: 'AI Recommendations',
     tooltip: 'AI Recommendations',
+  },
+  {
+    href: '/insights',
+    icon: HeartPulse,
+    label: 'Personalized Insights',
+    tooltip: 'Personalized Insights',
   },
   {
     href: '/appointments',

@@ -37,7 +37,17 @@ export const mockFoodData = [
   { date: 'Thu', minutes: 80 },
   { date: 'Fri', minutes: 70 },
   { date: 'Sat', minutes: 90 },
-  { date: 'Sun', hours: 85 },
+  { date: 'Sun', minutes: 85 },
+];
+
+export const mockWaterData = [
+  { date: '2024-07-01', liters: 1.5 },
+  { date: '2024-07-02', liters: 2 },
+  { date: '2024-07-03', liters: 1.8 },
+  { date: '2024-07-04', liters: 2.2 },
+  { date: '2024-07-05', liters: 2.5 },
+  { date: '2024-07-06', liters: 2.1 },
+  { date: '2024-07-07', liters: 2.3 },
 ];
 
 export const mockArticles = [

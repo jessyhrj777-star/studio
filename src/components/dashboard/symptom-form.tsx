@@ -59,6 +59,7 @@ const formSchema = z.object({
   sleepHours: z.coerce.number().min(0).max(24).optional(),
   workHours: z.coerce.number().min(0).max(24).optional(),
   foodDuration: z.coerce.number().min(0).optional(),
+  waterIntake: z.coerce.number().min(0).optional(),
   notes: z.string().optional(),
 });
 
@@ -249,6 +250,19 @@ export function SymptomForm() {
                     <FormLabel>Time spent on meals (minutes)</FormLabel>
                     <FormControl>
                       <Input type="number" placeholder="e.g., 60" {...field} />
+                    </FormControl>
+                    <FormMessage />
+                  </FormItem>
+                )}
+              />
+               <FormField
+                control={form.control}
+                name="waterIntake"
+                render={({ field }) => (
+                  <FormItem>
+                    <FormLabel>Water Intake (Liters)</FormLabel>
+                    <FormControl>
+                      <Input type="number" step="0.1" placeholder="e.g., 2.5" {...field} />
                     </FormControl>
                     <FormMessage />
                   </FormItem>

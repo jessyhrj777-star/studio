@@ -1,5 +1,5 @@
 import { FoodChart } from '@/components/dashboard/food-chart';
-import { InsightsGenerator } from '@/components/dashboard/insights-generator';
+import { WaterChart } from '@/components/dashboard/water-chart';
 import { MoodChart } from '@/components/dashboard/mood-chart';
 import { SleepChart } from '@/components/dashboard/sleep-chart';
 import { WorkChart } from '@/components/dashboard/work-chart';
@@ -17,9 +17,7 @@ export default function DashboardPage() {
         <SleepChart />
         <WorkChart />
         <FoodChart />
-      </div>
-      <div className="mt-6">
-        <InsightsGenerator />
+        <WaterChart />
       </div>
     </div>
   );

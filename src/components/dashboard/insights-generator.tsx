@@ -16,13 +16,13 @@ import { useToast } from '@/hooks/use-toast';
 import { Sparkles } from 'lucide-react';
 import { Skeleton } from '../ui/skeleton';
 
-const exampleData = `July 1: Started period. Mild cramps, feeling tired. Mood: Irritable. Slept 6 hours.
-July 2: Heavy flow. More intense cramps. Mood: Sad. Slept 5.5 hours, woke up a few times.
-July 3: Flow lightening. Cramps subsided. Mood: Neutral. Slept 7 hours.
+const exampleData = `July 1: Started period. Mild cramps, feeling tired. Mood: Irritable. Slept 6 hours. Water intake: 1.5L. Food: Had 3 meals.
+July 2: Heavy flow. More intense cramps. Mood: Sad. Slept 5.5 hours, woke up a few times. Water intake: 1.2L. Food: Had 2 meals.
+July 3: Flow lightening. Cramps subsided. Mood: Neutral. Slept 7 hours. Water intake: 2L. Food: Had 3 meals.
 ...
-July 14: Ovulation. High energy. Mood: Happy, confident. Slept 8 hours.
+July 14: Ovulation. High energy. Mood: Happy, confident. Slept 8 hours. Water intake: 2.5L. Food: Had 3 meals and a snack.
 ...
-July 25: PMS symptoms starting. Bloating, breast tenderness. Mood: Anxious. Slept 6.5 hours. Craving sweets.`;
+July 25: PMS symptoms starting. Bloating, breast tenderness. Mood: Anxious. Slept 6.5 hours. Craving sweets. Water intake: 1.8L. Food: Had 3 meals.`;
 
 export function InsightsGenerator() {
   const [symptomData, setSymptomData] = React.useState(exampleData);
