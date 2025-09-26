@@ -1,3 +1,28 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "article-1",
+      "description": "A calming image related to menstrual health.",
+      "imageUrl": "https://images.unsplash.com/photo-1554424518-336ec861b705?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx3ZWxsbmVzcyUyMHJlbGF4fGVufDB8fHx8MTc1ODg3ODI2MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wellness relax"
+    },
+    {
+      "id": "article-2",
+      "description": "An image representing mental well-being and mood.",
+      "imageUrl": "https://images.unsplash.com/photo-1710322144652-bcea73280334?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtZW50YWwlMjBoZWFsdGh8ZW58MHx8fHwxNzU4ODEwNDczfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mental health"
+    },
+    {
+      "id": "article-3",
+      "description": "An image about nutrition and healthy eating for women.",
+      "imageUrl": "https://images.unsplash.com/photo-1467453678174-768ec283a940?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8aGVhbHRoeSUyMGZvb2R8ZW58MHx8fHwxNzU4ODM0NTk4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "healthy food"
+    },
+    {
+      "id": "article-4",
+      "description": "An image related to fitness and exercise.",
+      "imageUrl": "https://images.unsplash.com/photo-1622587200415-17bebe3af4e7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxmaXRuZXNzJTIweW9nYXxlbnwwfHx8fDE3NTg4NzgyNjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fitness yoga"
+    }
+  ]
 }
