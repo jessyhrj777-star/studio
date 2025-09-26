@@ -20,6 +20,26 @@ export const mockSleepData = [
   { date: 'Sun', hours: 8.5 },
 ];
 
+export const mockWorkData = [
+  { date: 'Mon', hours: 8 },
+  { date: 'Tue', hours: 8.5 },
+  { date: 'Wed', hours: 9 },
+  { date: 'Thu', hours: 7 },
+  { date: 'Fri', hours: 8 },
+  { date: 'Sat', hours: 2 },
+  { date: 'Sun', hours: 0 },
+];
+
+export const mockFoodData = [
+  { date: 'Mon', minutes: 60 },
+  { date: 'Tue', minutes: 75 },
+  { date: 'Wed', minutes: 65 },
+  { date: 'Thu', minutes: 80 },
+  { date: 'Fri', minutes: 70 },
+  { date: 'Sat', minutes: 90 },
+  { date: 'Sun', hours: 85 },
+];
+
 export const mockArticles = [
   {
     id: '1',
